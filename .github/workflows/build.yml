@@ -15,7 +15,7 @@ permissions:
   attestations: write
 env:
   IMAGE: ghcr.io/coreyjonoliver-labs/claude-dev
-  TAG: "0.2.0"
+  TAG: "0.2.1"
   LOCAL: claude-dev:smoke
 jobs:
   build:

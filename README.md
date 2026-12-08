@@ -79,7 +79,7 @@ On `main` (a push touching the image inputs, `ci/` or the workflow, or a manual
 `ci/release.sh verify` checks the pushed image's **config digest** equals the tested
 image's (an image ID is not comparable across a loaded image and a pushed one, so the
 config digest is what both sides share). It attests that **registry digest**, and only
-then `ci/release.sh tag` points `ghcr.io/coreyjonoliver-labs/claude-dev:0.2.0` at it and
+then `ci/release.sh tag` points `ghcr.io/coreyjonoliver-labs/claude-dev:0.2.1` at it and
 checks the tag resolves to exactly that digest. A failed gate leaves at most an
 untagged, unattested digest, never the tag. The tag is a human-readable label only; pin
 the digest. Action versions are SHA-pinned and kept current by Renovate.
