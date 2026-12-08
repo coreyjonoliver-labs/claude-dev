@@ -40,7 +40,7 @@ RUN mkdir -p -m 755 /etc/apt/keyrings \
 # placeholder stub, and without it `claude` is not runnable. The build fails if
 # the installed binary does not report exactly the pinned version.
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ARG CLAUDE_CODE_VERSION=2.1.296
+ARG CLAUDE_CODE_VERSION=2.1.335
 RUN npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" \
  && npm cache clean --force \
  && v="$(claude --version)" \
